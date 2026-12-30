@@ -631,8 +631,8 @@ function renderSiteFooter() {
           <p class="footer-brand-title" data-i18n="footer.brand">MLL Agro Industries Pvt. Ltd. led agro-industrial group</p>
           <p class="footer-about" data-i18n="footer.about">Vansh Group operates from Barabanki through MLL Agro Industries, Fish Gold Industries, and New Vanshika Bio Agro Industries.</p>
           <div class="footer-social">
-            <a href="https://www.facebook.com/FishGoldIndustries/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
-            <a href="https://www.instagram.com/fishgoldindustries_official/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+            <a href="https://www.facebook.com/mllagrobbk" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+            <a href="https://www.instagram.com/mllagroindustries_official/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
             <a href="https://www.linkedin.com/company/vansh-group-lucknow/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
             <a href="${whatsappUrl}" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
           </div>

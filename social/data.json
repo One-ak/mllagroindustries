@@ -6,7 +6,7 @@
     "bio": "Pioneering Organic Agro Inputs, Soil Health Solutions & Premium Feed Manufacturing. Based in Barabanki, empowering farmers across India and Nepal.",
     "stats": [
       { "value": "4", "label": "Official Websites" },
-      { "value": "10", "label": "Social Profiles" }
+      { "value": "12", "label": "Social Profiles" }
     ]
   },
   "heroProduct": {
@@ -93,6 +93,18 @@
           "icon": "FaFacebook",
           "color": "#0866FF",
           "label": "Facebook | @mllagrobbk"
+        },
+        {
+          "url": "https://www.instagram.com/mllagroindustries_official/",
+          "icon": "FaInstagram",
+          "color": "#C13584",
+          "label": "Instagram | @mllagroindustries_official"
+        },
+        {
+          "url": "https://www.youtube.com/@VanshGroupOfficial",
+          "icon": "FaGlobe",
+          "color": "#D91414",
+          "label": "YouTube | Vansh Group"
         }
       ]
     },
